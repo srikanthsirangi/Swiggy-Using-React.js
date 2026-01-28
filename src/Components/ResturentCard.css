@@ -1,0 +1,102 @@
+/* Mobile Responsive for All Devices */
+
+.favorite-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255,255,255,0.9);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.favorite-btn:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.favorite-active {
+  background: white;
+}
+
+/* Large Desktop */
+@media (min-width: 1400px) {
+  .card {
+    width: 220px !important;
+    height: 340px !important;
+  }
+}
+
+/* Desktop */
+@media (max-width: 1200px) {
+  .card {
+    width: 190px !important;
+    height: 310px !important;
+  }
+}
+
+/* Tablet Landscape */
+@media (max-width: 1024px) {
+  .card {
+    width: 180px !important;
+    height: 300px !important;
+    margin: 8px !important;
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 768px) {
+  .card {
+    width: 160px !important;
+    height: 280px !important;
+    margin: 8px !important;
+  }
+  .card img {
+    height: 45% !important;
+  }
+  .card div[style*="padding"] p {
+    font-size: 14px !important;
+    margin: 3px 0 !important;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 640px) {
+  .card {
+    width: 150px !important;
+    height: 270px !important;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+  .card {
+    width: 140px !important;
+    height: 260px !important;
+    margin: 5px !important;
+  }
+  .card div[style*="padding"] p {
+    font-size: 12px !important;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .card {
+    width: 130px !important;
+    height: 240px !important;
+    margin: 4px !important;
+  }
+  .card div[style*="padding"] p {
+    font-size: 11px !important;
+    margin: 2px 0 !important;
+  }
+}

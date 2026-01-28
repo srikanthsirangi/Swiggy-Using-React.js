@@ -1,0 +1,285 @@
+.location-section {
+  margin: 1.5rem 0;
+}
+
+.location-card {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  padding: 12px 16px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+  max-width: 300px;
+  margin: 0 auto;
+  gap: 12px;
+}
+
+.location-icon {
+  font-size: 20px;
+}
+
+.location-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.location-label {
+  font-size: 12px;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+.location-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 2rem;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.search-section {
+  margin-top: 2rem;
+}
+
+.search-container {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto 1rem;
+  background: white;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.search-input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-button {
+  padding: 15px 20px;
+  background: #ff6b35;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.quick-search-tags {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: rgba(255,255,255,0.2);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.tag:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Mobile Responsive for All Devices */
+
+/* Large Desktop */
+@media (min-width: 1400px) {
+  .hero-title {
+    font-size: 5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.4rem;
+  }
+  .search-container {
+    max-width: 600px;
+  }
+}
+
+/* Desktop */
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+/* Tablet Landscape */
+@media (max-width: 1024px) {
+  .hero-section {
+    padding: 1.5rem;
+    min-height: 75vh;
+  }
+  .hero-title {
+    font-size: 3rem;
+  }
+  .search-container {
+    max-width: 450px;
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 1rem;
+    min-height: 70vh;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .search-container {
+    max-width: 90%;
+  }
+  .search-input {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+  .search-button {
+    padding: 12px 16px;
+  }
+  .tag {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 640px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .search-container {
+    max-width: 95%;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+  .search-input {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+  .quick-search-tags {
+    gap: 8px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .hero-section {
+    padding: 0.5rem;
+  }
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  .hero-subtitle {
+    font-size: 0.8rem;
+  }
+  .search-input {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  .search-button {
+    padding: 8px 12px;
+  }
+  .tag {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+  .quick-search-tags {
+    gap: 6px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 1rem;
+    min-height: 70vh;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .search-container {
+    max-width: 90%;
+  }
+  .search-input {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+  .search-button {
+    padding: 12px 16px;
+  }
+  .tag {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+  .search-input {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+  .quick-search-tags {
+    gap: 8px;
+  }
+}

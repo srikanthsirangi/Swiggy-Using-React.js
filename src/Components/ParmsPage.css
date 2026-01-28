@@ -1,0 +1,166 @@
+.restaurant-header {
+  padding: 20px;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.restaurant-name {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.menu-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.category-section {
+  margin-bottom: 30px;
+}
+
+.category-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #3d4152;
+  margin-bottom: 15px;
+  padding: 12px 0;
+  border-bottom: 2px solid #ff6b35;
+  transition: color 0.3s ease;
+}
+
+.category-title:hover {
+  color: #ff6b35;
+}
+
+.toggle-arrow {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff6b35;
+  transition: transform 0.3s ease;
+}
+
+.toggle-arrow:hover {
+  transform: scale(1.2);
+}
+
+.menu-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  flex-direction: row-reverse;
+}
+
+.menu-item:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.item-image-container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.item-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.item-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #666;
+}
+
+.count-controls {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border: 1px solid #e0e0e0;
+}
+
+.count-btn {
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.count-btn:hover {
+  transform: scale(1.1);
+}
+
+.count-btn.minus {
+  background: #ff6b35;
+  color: white;
+}
+
+.count-btn.plus {
+  background: #60b246;
+  color: white;
+}
+
+.count-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.count-display {
+  margin: 0 12px;
+  font-weight: bold;
+  color: #3d4152;
+  min-width: 20px;
+  text-align: center;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #3d4152;
+  margin: 0 0 8px 0;
+}
+
+.item-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #60b246;
+  margin: 0 0 8px 0;
+}
+
+.item-description {
+  color: #7e808c;
+  line-height: 1.4;
+  margin: 0;
+}

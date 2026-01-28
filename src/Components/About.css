@@ -1,0 +1,144 @@
+/* About Component Styles */
+.about-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 80vh;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #3d4152;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ff6b35;
+}
+
+.about-header p {
+  font-size: 1.2rem;
+  color: #7e808c;
+}
+
+.about-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.about-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.about-card h3 {
+  color: #3d4152;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.about-card p {
+  color: #7e808c;
+  line-height: 1.6;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-around;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  padding: 2rem;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+}
+
+.stat-item h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.stat-item p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 1rem;
+  }
+  .about-header h1 {
+    font-size: 2rem;
+  }
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .about-card {
+    padding: 1.5rem;
+  }
+  .about-card h3 {
+    font-size: 1.3rem;
+  }
+  .about-card p {
+    font-size: 14px;
+  }
+  .stats-section {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  .stat-item h2 {
+    font-size: 2rem;
+  }
+  .stat-item p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-container {
+    padding: 0.5rem;
+  }
+  .about-header h1 {
+    font-size: 1.8rem;
+  }
+  .about-header p {
+    font-size: 1rem;
+  }
+  .about-card {
+    padding: 1rem;
+  }
+  .about-card h3 {
+    font-size: 1.2rem;
+  }
+  .about-card p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .stats-section {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .stat-item h2 {
+    font-size: 1.8rem;
+  }
+}

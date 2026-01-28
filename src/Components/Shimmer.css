@@ -1,0 +1,103 @@
+.shimmer-container {
+  padding: 20px;
+}
+
+.filter-shimmer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.shimmer-input {
+  width: 260px;
+  height: 40px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.shimmer-btn {
+  width: 100px;
+  height: 40px;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.cards-shimmer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.shimmer-card {
+  width: 200px;
+  height: 320px;
+  border-radius: 12px;
+  padding: 10px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.shimmer-img {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  margin-bottom: 10px;
+}
+
+.shimmer-text {
+  height: 16px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  margin-bottom: 8px;
+}
+
+.shimmer-text.short {
+  width: 60%;
+}
+
+.shimmer-text.shorter {
+  width: 40%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .filter-shimmer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .shimmer-input {
+    width: 100%;
+    max-width: 300px;
+  }
+  .shimmer-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+  .cards-shimmer {
+    justify-content: center;
+  }
+  .shimmer-card {
+    width: 160px;
+    height: 280px;
+  }
+}
